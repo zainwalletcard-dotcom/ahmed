@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "username": "ahmed",
+      "passwordHash": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+      "displayName": "ahmed",
+      "profilePic": "",
+      "status": "Hey there! I am using WhatsApp Clone.",
+      "createdAt": "2026-06-11T17:49:56.192Z"
+    }
+  ],
+  "messages": []
+}
